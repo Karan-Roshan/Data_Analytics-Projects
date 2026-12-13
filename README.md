@@ -1,4 +1,4 @@
-# Company Data Analysis & Excel Dashboard
+# Company Data Analysis
 
 ## Overview
 This repository contains an end-to-end data analysis project built using Microsoft Excel and Google Sheets. The goal of the project is to analyze company-level data, identify patterns and trends, and present the findings through an interactive dashboard that makes the insights easy to understand at a glance.
