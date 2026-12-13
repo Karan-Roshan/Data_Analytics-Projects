@@ -1,50 +1,42 @@
-# Company Data Analysis
+# Data Analytics Projects
 
-## Overview
-This repository contains an end-to-end data analysis project built using Microsoft Excel and Google Sheets. The goal of the project is to analyze company-level data, identify patterns and trends, and present the findings through an interactive dashboard that makes the insights easy to understand at a glance.
-
-The project is intended for anyone who wants to quickly understand:
-- What data was analyzed
-- What business problem the analysis addresses
-- What tools and techniques were used
-- What insights and findings were discovered
+A collection of end-to-end data analysis projects covering data cleaning, exploratory analysis, SQL querying and interactive dashboard reporting. Each project turns raw business data into clear, actionable insights.
 
 ## Business Problem
 
-The company needed a clear view of its performance across different departments, regions, or time periods, but the raw data was scattered across multiple sheets and difficult to interpret. Decision-makers lacked a single, easy-to-read view that could help them:
+Organizations generate large volumes of sales, customer and operational data, but it is often scattered, inconsistent and difficult to interpret. Without a clear, consolidated view, decision-makers struggle to track performance, spot underperforming areas and act quickly. These projects address that gap by cleaning and structuring raw data, analyzing it to answer specific business questions and presenting the results through easy-to-read dashboards.
 
-- Track key performance indicators (KPIs) over time
-- Identify underperforming areas that need attention
-- Compare performance across categories (region, product, department, etc.)
-- Make faster, data-driven decisions
+## Objectives
 
-This project addresses that gap by consolidating the raw data into a clean, structured format and presenting it through a visual dashboard.
+- Track key performance indicators such as revenue, orders, profit and growth
+- Identify trends across time periods, regions, products and customer segments
+- Highlight top and underperforming categories that need attention
+- Deliver clear dashboards that support faster, data-driven decisions
 
-## Problem Statement
-1. How can the company's raw operational data be structured and analyzed to reveal meaningful trends?
-2. Which factors are driving the differences in performance across [departments / regions / products], and how can this be visualized so that stakeholders can act on it quickly?
+## Tools and Technologies
 
-## Dataset
-- **Format:** Excel (.xlsx) / CSV
+- **SQL (MySQL)**: Data extraction, joins, aggregations and business queries
+- **Python (Pandas)**: Data cleaning, transformation and exploratory analysis
+- **MongoDB**: Working with NoSQL document data and aggregation pipelines
+- **Power BI**: Data modeling, DAX measures and interactive reports
+- **Tableau**: Visual analytics and interactive dashboards
+- **Microsoft Excel / Google Sheets**: Pivot tables, formulas and dashboards
 
-- **Microsoft Excel** – Data cleaning, transformation, pivot tables, and formulas (VLOOKUP, INDEX-MATCH, IF, SUMIFS, COUNTIFS, etc.)
-- **Google Sheets** – Collaborative data review and secondary analysis
-- **Excel Dashboard** – Interactive charts, slicers, and KPI cards for visual reporting
-- **Pivot Tables and Pivot Charts** – Summarizing large datasets for quick insights
-- **Conditional Formatting** – Highlighting outliers, trends, and performance thresholds
+## Approach
 
-## Approach and Methodology
+1. **Data Collection**: Source raw datasets from Kaggle and other public sources
+2. **Data Cleaning**: Handle missing values, duplicates and inconsistent formats
+3. **Analysis**: Use SQL, Python (Pandas) and Excel to explore trends and answer business questions
+4. **Visualization**: Build dashboards in Power BI, Tableau and Excel with KPIs, charts and filters
+5. **Insights**: Summarize findings and recommendations for stakeholders
 
-1. **Data Collection** – Gathered raw data from Kaggle.
-2. **Data Cleaning** – Removed duplicates, handled missing values, standardized formats, and corrected inconsistent entries.
-3. **Data Transformation** – Created calculated columns and pivot tables to summarize the data by relevant categories.
-4. **Exploratory Analysis** – Studied trends, distributions, and relationships within the data to understand underlying patterns.
-5. **Dashboard Design** – Built an interactive Excel dashboard using charts, slicers, and KPI indicators to make the analysis easy to explore and understand.
-6. **Insight Generation** – Interpreted the results to answer the business problem and support the problem statements.
+## Key Findings
 
-## Dashboard Features
-- Summary KPI cards (e.g., total revenue, total profit, growth rate)
-- Trend charts showing performance over time
-- Category-wise comparison charts (region, department, product, etc.)
-- Interactive slicers/filters for dynamic exploration of the data
-- Clean, color-coded layout for quick readability
+- Identified the products, categories and regions that drive the majority of revenue
+- Uncovered seasonal and monthly patterns in sales and customer demand
+- Highlighted low-performing segments and opportunities for improvement
+- Revealed customer behavior patterns to support targeted marketing and inventory planning
+
+## Skills Demonstrated
+
+Data cleaning, data modeling, exploratory data analysis, KPI design, dashboard development, business reporting and data storytelling.
